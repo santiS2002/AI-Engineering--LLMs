@@ -1,0 +1,13 @@
+[project]
+name = "practica1"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-anthropic>=1.7.11",
+    "langchain-openai>=1.8.3",
+    "openai>=3.55.1",
+    "pygame>=2.6.1",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+]

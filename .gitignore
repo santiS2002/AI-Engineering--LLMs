@@ -1,0 +1,12 @@
+.env
+
+.venv/
+
+practica.zip
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.idea/
